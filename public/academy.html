@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>14 Trades Academy · Programme d'un an sur candidature</title>
+<meta name="description" content="Un programme d'un an pour apprendre le day trading avec méthode et discipline. Admission sur candidature.">
+<meta name="theme-color" content="#0A0A0A">
+<style>
+*{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{background:#0A0A0A;color:#f1ecdc;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;line-height:1.5;padding-bottom:calc(84px + env(safe-area-inset-bottom))}
+.w{max-width:520px;margin:0 auto;padding:0 18px}
+.ser{font-family:Georgia,'Times New Roman',serif;font-weight:400}
+.k{font-size:11px;letter-spacing:.24em;color:#d8b755;font-weight:800;text-transform:uppercase}
+.top{display:flex;justify-content:space-between;align-items:center;padding:20px 0 6px;font-size:12px;letter-spacing:.2em;color:#b9b093}
+.top b{font-size:19px;color:#d8b755;letter-spacing:0}.top a{color:#b9b093;text-decoration:none;font-size:12px;letter-spacing:0;border:1px solid #2c2614;border-radius:20px;padding:6px 11px}
+h1{font-size:36px;line-height:1.1;color:#fff;margin:12px 0 14px}h1 em{color:#d8b755;font-style:normal}
+h2{font-size:25px;line-height:1.2;color:#fff;margin:6px 0 12px}
+p{font-size:15px;color:#cfc7ab}
+.btn{display:block;width:100%;border:0;background:linear-gradient(180deg,#e8c971,#b8923a);color:#1a1400;border-radius:13px;padding:16px;font-weight:900;font-size:16px;text-align:center;text-decoration:none;cursor:pointer;font-family:inherit}
+.btn:disabled{opacity:.5}
+.btn2{display:block;border:1px solid #3a3118;color:#d8b755;border-radius:13px;padding:14px;font-weight:700;font-size:14px;text-align:center;text-decoration:none;margin-top:10px}
+.hero{padding:22px 0 8px}
+.tr{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:20px}.tr div{border:1px solid #2c2614;border-radius:12px;padding:11px 8px;font-size:12.5px;color:#e4dcc0;text-align:center;background:#0f0d07}.tr b{display:block;color:#d8b755;font-size:14px;margin-bottom:2px}
+.sec{padding:34px 0 0}
+.pr{display:flex;gap:13px;margin-top:12px;align-items:flex-start}.pr .ic{flex:0 0 38px;height:38px;border-radius:11px;background:#1b1608;border:1px solid #3a3118;color:#d8b755;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:15px}
+.pr b{color:#fff;font-size:15px;display:block;margin-bottom:2px}.pr span{font-size:14px;color:#cfc7ab;line-height:1.5}
+.two{display:grid;grid-template-columns:1fr;gap:10px}
+.card{border:1px solid #2c2614;border-radius:16px;padding:15px;background:#0f0d07;font-size:14.5px;line-height:1.6;color:#e4dcc0}
+.card b{color:#fff}.card .m{font-size:11px;letter-spacing:.18em;font-weight:800;display:block;margin-bottom:6px}
+.yes .m{color:#3ff0a8}.no .m{color:#ff8b8b}
+.ph{display:flex;gap:12px;margin-top:10px;align-items:flex-start}.num{flex:0 0 40px;height:40px;border-radius:50%;border:1.5px solid #d8b755;color:#d8b755;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:14px}.ph .card{flex:1}
+.price{border:1px solid rgba(201,168,76,.6);border-radius:20px;padding:20px;background:radial-gradient(circle at 15% 0,#2f2611 0,#100d07 72%)}
+.price .r{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid #2f2611;padding:12px 0;font-size:15px;color:#e4dcc0}.price .r b{font-size:27px;color:#fff;font-family:Georgia,serif;font-weight:400}
+.price .tot{margin-top:12px;font-size:14px;color:#d8b755}.price .tot b{color:#fff}
+.fine{font-size:12px;color:#8a8a8a;line-height:1.6;margin-top:12px}
+details{border:1px solid #2c2614;border-radius:14px;background:#0f0d07;margin-top:9px}summary{list-style:none;padding:15px;font-size:15px;color:#fff;cursor:pointer;display:flex;justify-content:space-between;gap:10px}summary::-webkit-details-marker{display:none}summary:after{content:"+";color:#d8b755;font-size:20px;line-height:1}details[open] summary:after{content:"–"}details p{padding:0 15px 15px;font-size:14.5px}
+details a{color:#d8b755}
+.ft{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;font-size:12.5px;margin:22px 0 10px}.ft a{color:#8a8a8a;text-decoration:none}
+.stk{position:fixed;left:0;right:0;bottom:0;background:rgba(10,10,10,.96);border-top:1px solid #3a3118;padding:11px 16px calc(11px + env(safe-area-inset-bottom));z-index:50;transform:translateY(110%);transition:transform .25s}
+.stk.on{transform:none}.stk .in{max-width:520px;margin:0 auto;display:flex;align-items:center;gap:12px}.stk .btn{padding:13px;font-size:15px;flex:1}.stk small{font-size:11.5px;color:#b9b093;line-height:1.35;flex:0 0 auto}
+/* candidature */
+#app{display:none;position:fixed;inset:0;background:#0A0A0A;z-index:100;overflow-y:auto}
+#app.on{display:block}
+.steps{display:flex;gap:6px;margin:10px 0 12px}.steps i{flex:1;height:4px;border-radius:3px;background:#2d2713}.steps i.on{background:#d8b755}
+label.l{display:block;font-size:11.5px;letter-spacing:.16em;color:#8b8468;font-weight:700;margin:18px 0 7px;text-transform:uppercase}
+input[type=text],input[type=email],input[type=tel],textarea{width:100%;border:1px solid #3a3118;border-radius:12px;padding:14px;font-size:16px;color:#f1ecdc;background:#0b0b0b;font-family:inherit}
+textarea{min-height:120px;resize:vertical}
+.opts{display:grid;gap:8px}.opt{border:1px solid #3a3118;border-radius:12px;padding:14px;font-size:15px;color:#e4dcc0;background:#0b0b0b;text-align:left;font-family:inherit;cursor:pointer}.opt.on{border-color:#d8b755;background:#1b1608;color:#fff}
+.chk{display:flex;gap:12px;font-size:14.5px;color:#e4dcc0;margin-top:14px;line-height:1.5;cursor:pointer}.chk input{flex:0 0 22px;height:22px;margin-top:1px;accent-color:#d8b755}
+.err{color:#ff8b8b;font-size:13.5px;margin-top:12px;min-height:18px}
+.back{background:none;border:0;color:#b9b093;font-size:14px;padding:12px 0;cursor:pointer;font-family:inherit}
+.hp{position:absolute;left:-9999px;opacity:0}
+.ok{text-align:center;padding:50px 0}.ok .ck{width:64px;height:64px;border-radius:50%;border:2px solid #3ff0a8;color:#3ff0a8;font-size:30px;display:flex;align-items:center;justify-content:center;margin:0 auto 18px}
+</style></head><body>
+
+<div class="w">
+  <div class="top"><span>14 TRADES</span><b class="ser">Academy</b><a href="/?tab=academy">Déjà élève ?</a></div>
+
+  <div class="hero" id="hero">
+    <div class="k">Programme d'un an · Sur candidature</div>
+    <h1 class="ser">Apprendre le day trading comme un <em>métier</em>.</h1>
+    <p>Un cadre exigeant, une pratique chaque jour et un suivi réel. Pas de raccourci, pas de promesse facile.</p>
+    <div style="margin-top:20px"><button class="btn" onclick="openApp()">Déposer ma candidature</button><a class="btn2" href="#programme">Voir le programme</a></div>
+    <div class="tr"><div><b>12 mois</b>de programme</div><div><b>2 h / jour</b>lundi au vendredi</div><div><b>Sur candidature</b>je lis chaque dossier</div><div><b>Avis</b>d'élèves, publiés tels quels</div></div>
+  </div>
+
+  <div class="sec"><div class="k">Notre philosophie</div><h2 class="ser">On forme des traders, pas des joueurs.</h2>
+    <div class="pr"><div class="ic">1</div><div><b>Le risque d'abord</b><span>Avant de chercher à gagner, tu apprends à ne pas perdre plus que prévu.</span></div></div>
+    <div class="pr"><div class="ic">2</div><div><b>La discipline avant le profit</b><span>Un plan, des règles, un journal. Chaque jour.</span></div></div>
+    <div class="pr"><div class="ic">3</div><div><b>La preuve, pas la promesse</b><span>Aucun gain garanti. Tu vois mes vrais résultats, gains et pertes.</span></div></div>
+  </div>
+
+  <div class="sec"><div class="k">Pour qui</div><h2 class="ser">Cette formation est exigeante.</h2>
+    <div class="two">
+      <div class="card yes"><span class="m">C'EST POUR TOI SI</span>Tu veux apprendre sérieusement.<br><br>Tu peux pratiquer <b>2 h par jour</b>, du lundi au vendredi, pendant un an.<br><br>Tu acceptes le risque et la discipline.</div>
+      <div class="card no"><span class="m">PAS POUR TOI SI</span>Tu cherches de l'argent rapide.<br><br>Tu veux copier des signaux sans comprendre.<br><br>Tu ne peux pas t'engager sur la durée.</div>
+    </div>
+  </div>
+
+  <div class="sec" id="programme"><div class="k">Le programme</div><h2 class="ser">Douze mois, quatre étapes.</h2>
+    <div class="ph"><div class="num">1</div><div class="card"><b>Mois 1 à 3 · Fondations</b><br>Lire le marché (supports et résistances, zones acheteurs et vendeurs), les types d'entrée, la gestion du risque, la psychologie.</div></div>
+    <div class="ph"><div class="num">2</div><div class="card"><b>Mois 4 à 6 · Méthode</b><br>Ton plan de trading écrit, ton journal, tes règles.</div></div>
+    <div class="ph"><div class="num">3</div><div class="card"><b>Mois 7 à 9 · Pratique encadrée</b><br>Tu exécutes ton plan, on corrige chaque semaine.</div></div>
+    <div class="ph"><div class="num">4</div><div class="card"><b>Mois 10 à 12 · Autonomie</b><br>Tu appliques seul, avec des bilans réguliers.</div></div>
+  </div>
+
+  <div class="sec"><div class="k">Chaque jour</div><h2 class="ser">2 heures de pratique.</h2>
+    <div class="card"><b>Préparer</b> ton plan · <b>Exécuter</b> avec discipline · <b>Noter</b> chaque trade dans ton journal · <b>Analyser</b> tes erreurs.</div>
+  </div>
+
+  <div class="sec"><div class="k">Ton espace élève</div><h2 class="ser">Tout ce qu'il te faut, au même endroit.</h2>
+    <div class="pr"><div class="ic">▤</div><div><b>Journal de trades</b><span>Chaque trade noté, avec ses erreurs.</span></div></div>
+    <div class="pr"><div class="ic">✓</div><div><b>Plan et routine du jour</b><span>Ce que tu prépares avant d'exécuter.</span></div></div>
+    <div class="pr"><div class="ic">◎</div><div><b>Bilans et suivi</b><span>Ta progression, semaine après semaine.</span></div></div>
+    <div class="pr"><div class="ic">✉</div><div><b>Chat de l'Academy</b><span>Tes questions, et les réponses de Sadikh.</span></div></div>
+    <div class="pr"><div class="ic">★</div><div><b>Classement de discipline</b><span>Pas de gains : l'assiduité et le respect du plan.</span></div></div>
+  </div>
+
+  <div class="sec"><div class="k">Comment ça se passe</div><h2 class="ser">De la candidature au premier jour.</h2>
+    <div class="pr"><div class="ic">1</div><div><b>Tu candidates</b><span>Quelques étapes courtes.</span></div></div>
+    <div class="pr"><div class="ic">2</div><div><b>Je lis ton dossier</b><span>Je te réponds. Si c'est non, tu ne paies rien.</span></div></div>
+    <div class="pr"><div class="ic">3</div><div><b>Tu paies</b><span>Wave, Orange Money ou crypto.</span></div></div>
+    <div class="pr"><div class="ic">4</div><div><b>Tu démarres</b><span>Ton espace élève s'ouvre.</span></div></div>
+  </div>
+
+  <div class="sec" id="prix"><div class="k">Le prix, en toute transparence</div><h2 class="ser">Ce que tu paies.</h2>
+    <div class="price"><div class="r"><span>Droit d'entrée</span><b>1 000 $</b></div><div class="r"><span>Mensualité</span><b>300 $ / mois</b></div>
+      <div class="tot">Sur 12 mois : 1 000 $ + 12 × 300 $ = <b>4 600 $</b></div></div>
+    <div class="fine">Aucun remboursement. Cette règle est écrite avant le paiement et tu dois l'accepter dans ta candidature.</div>
+  </div>
+
+  <div class="sec"><div class="k">Qui te forme</div><h2 class="ser">Sadikh Sarr · Dakar</h2>
+    <div class="card">Fondateur de 14 Trades, basé à Dakar. Lis les avis des membres avant de candidater.</div>
+    <a class="btn2" href="/avis.html">Voir les avis</a>
+  </div>
+
+  <div class="sec"><div class="k">Questions fréquentes</div>
+    <details><summary>Garantissez-vous des gains ?</summary><p>Non. Personne ne peut le garantir. Le trading comporte un risque élevé de perte. Je te donne une méthode, un cadre et un suivi : les résultats dépendent de ton travail et du marché.</p></details>
+    <details><summary>Y a-t-il un remboursement ?</summary><p>Non. Cette règle est écrite avant le paiement et tu dois l'accepter dans ta candidature.</p></details>
+    <details><summary>Combien de temps par jour ?</summary><p>2 heures de pratique, du lundi au vendredi, pendant 12 mois.</p></details>
+    <details><summary>Comment se passe l'admission ?</summary><p>Tu déposes ta candidature, je la lis et je te réponds. Tu paies seulement si je t'accepte.</p></details>
+    <details><summary>Puis-je poser une question avant de candidater ?</summary><p>Oui. Écris-moi sur <a href="https://wa.me/221788255099" rel="noopener">WhatsApp</a>.</p></details>
+  </div>
+
+  <div class="sec" id="cta2"><button class="btn" onclick="openApp()">Déposer ma candidature</button>
+    <div class="fine">Le trading comporte un risque élevé de perte. Aucun résultat n'est garanti. Contenu éducatif, pas un conseil financier.</div>
+    <div class="ft"><a href="/terms.html">Conditions</a><a href="/privacy.html">Confidentialité</a><a href="/terms.html#risk">Risques</a><a href="https://wa.me/221788255099" rel="noopener">WhatsApp</a></div>
+  </div>
+</div>
+
+<div class="stk" id="stk"><div class="in"><button class="btn" onclick="openApp()">Déposer ma candidature</button><small>Sur candidature<br>1 000 $ + 300 $/mois</small></div></div>
+
+<div id="app"><div class="w" id="appw"></div></div>
+
+<script>
+(function () {
+  var SRV = 'https://14trades-server-production.up.railway.app', S = { step: 1, level: '', avail: null }, el = function (i) { return document.getElementById(i); };
+  function esc(t) { return String(t == null ? '' : t).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+  // barre fixe : visible après le haut de page, cachée quand le dernier bouton est à l'écran
+  var stk = el('stk'), hero = el('hero'), last = el('cta2');
+  function bar() { var y = hero.getBoundingClientRect().bottom, l = last.getBoundingClientRect().top; stk.classList.toggle('on', y < 0 && l > window.innerHeight - 40); }
+  window.addEventListener('scroll', bar, { passive: true }); bar();
+  var form = { name: '', email: '', wa: '', city: '', motive: '', risk: false, price: false, hp: '' };
+  function head(n) { return '<div class="top"><span>CANDIDATURE</span><b class="ser">Academy</b><a href="#" onclick="closeApp();return false">Fermer</a></div><div class="steps">' + [1, 2, 3].map(function (i) { return '<i class="' + (i <= n ? 'on' : '') + '"></i>'; }).join('') + '</div><div class="k">Étape ' + n + ' sur 3</div>'; }
+  function draw() {
+    var h = '', w = el('appw');
+    if (S.step === 1) {
+      h = head(1) + '<h1 class="ser" style="font-size:30px">Qui es-tu ?</h1>' +
+        '<label class="l">Ton prénom et ton nom</label><input type="text" id="f-name" autocomplete="name" value="' + esc(form.name) + '">' +
+        '<label class="l">Ton email</label><input type="email" id="f-email" autocomplete="email" value="' + esc(form.email) + '">' +
+        '<label class="l">Ton numéro WhatsApp (avec l\'indicatif)</label><input type="tel" id="f-wa" autocomplete="tel" placeholder="+221…" value="' + esc(form.wa) + '">' +
+        '<label class="l">Ta ville ou ton pays</label><input type="text" id="f-city" value="' + esc(form.city) + '">' +
+        '<input class="hp" tabindex="-1" autocomplete="off" id="f-hp">' +
+        '<div class="err" id="err"></div><button class="btn" onclick="nextStep()">Continuer</button>';
+    } else if (S.step === 2) {
+      h = head(2) + '<h1 class="ser" style="font-size:30px">Parle-moi de toi.</h1>' +
+        '<label class="l">Ton niveau actuel</label><div class="opts">' + [['debutant', 'Débutant'], ['quelques_mois', 'Je trade depuis quelques mois'], ['plus_1_an', 'Je trade depuis plus d\'un an']].map(function (o) { return '<button type="button" class="opt' + (S.level === o[0] ? ' on' : '') + '" onclick="pick(\'level\',\'' + o[0] + '\')">' + o[1] + '</button>'; }).join('') + '</div>' +
+        '<label class="l">Peux-tu pratiquer 2 h par jour, du lundi au vendredi, pendant un an ?</label><div class="opts">' + [['yes', 'Oui'], ['no', 'Non']].map(function (o) { return '<button type="button" class="opt' + (S.avail === o[0] ? ' on' : '') + '" onclick="pick(\'avail\',\'' + o[0] + '\')">' + o[1] + '</button>'; }).join('') + '</div>' +
+        '<label class="l">Pourquoi veux-tu apprendre le trading ?</label><textarea id="f-motive" placeholder="Écris quelques lignes avec tes mots.">' + esc(form.motive) + '</textarea>' +
+        '<div class="err" id="err"></div><button class="btn" onclick="nextStep()">Continuer</button><button class="back" onclick="prevStep()">← Retour</button>';
+    } else if (S.step === 3) {
+      h = head(3) + '<h1 class="ser" style="font-size:30px">Ton engagement.</h1><p>Lis bien, puis coche. C\'est ce qui rend l\'Academy sérieuse pour tout le monde.</p>' +
+        '<label class="chk"><input type="checkbox" id="f-risk"' + (form.risk ? ' checked' : '') + '><span>Je comprends que le trading comporte un risque élevé de perte et qu\'aucun gain n\'est garanti.</span></label>' +
+        '<label class="chk"><input type="checkbox" id="f-price"' + (form.price ? ' checked' : '') + '><span>J\'ai lu le prix (1 000 $ d\'entrée puis 300 $ par mois) et la règle : aucun remboursement.</span></label>' +
+        '<div class="err" id="err"></div><button class="btn" id="f-send" onclick="sendApp()">Envoyer ma candidature</button><button class="back" onclick="prevStep()">← Retour</button>' +
+        '<div class="fine">Je lis chaque candidature. Si elle est acceptée, je te contacte pour le paiement. Sinon, tu ne paies rien.</div>';
+    } else {
+      h = '<div class="ok"><div class="ck">✓</div><h1 class="ser" style="font-size:30px">Candidature reçue.</h1><p>Merci ' + esc(form.name.split(' ')[0]) + '. Je lis ton dossier et je te réponds par email ou sur WhatsApp. Tu ne paies rien avant mon accord.</p><div style="margin-top:22px"><button class="btn2" style="width:100%;background:none" onclick="closeApp()">Retour à la page</button></div></div>';
+    }
+    w.innerHTML = h; el('app').scrollTop = 0;
+  }
+  function grab() { var g = function (i) { var e = el(i); return e ? e.value.trim() : null; };
+    if (S.step === 1) { form.name = g('f-name'); form.email = g('f-email'); form.wa = g('f-wa'); form.city = g('f-city'); form.hp = g('f-hp') || ''; }
+    if (S.step === 2) form.motive = g('f-motive');
+    if (S.step === 3) { form.risk = el('f-risk').checked; form.price = el('f-price').checked; } }
+  function fail(m) { var e = el('err'); if (e) e.textContent = m; return false; }
+  window.pick = function (k, v) { grab(); S[k] = v; draw(); };
+  window.openApp = function () { S.step = 1; el('app').classList.add('on'); document.body.style.overflow = 'hidden'; draw(); };
+  window.closeApp = function () { el('app').classList.remove('on'); document.body.style.overflow = ''; };
+  window.prevStep = function () { grab(); S.step--; draw(); };
+  window.nextStep = function () {
+    grab();
+    if (S.step === 1) {
+      if (form.name.length < 3) return fail('Écris ton prénom et ton nom.');
+      if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(form.email)) return fail('Email invalide.');
+      if (!/^\+?[0-9]{6,15}$/.test(form.wa.replace(/[\s().-]/g, ''))) return fail('Numéro WhatsApp invalide (avec l\'indicatif, ex. +221…).');
+    }
+    if (S.step === 2) {
+      if (!S.level) return fail('Choisis ton niveau.');
+      if (!S.avail) return fail('Réponds à la question sur ton temps disponible.');
+      if (S.avail === 'no') return fail('Ce programme demande 2 h par jour, du lundi au vendredi. Reviens quand tu es disponible.');
+      if (form.motive.length < 30) return fail('Écris au moins quelques lignes (30 caractères).');
+    }
+    S.step++; draw();
+  };
+  window.sendApp = function () {
+    grab(); if (!form.risk || !form.price) return fail('Coche les deux cases pour continuer.');
+    var b = el('f-send'); b.disabled = true; b.textContent = 'Envoi…';
+    fetch(SRV + '/api/academy/apply', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ name: form.name, email: form.email, whatsapp: form.wa, city: form.city, level: S.level, avail: S.avail === 'yes', motive: form.motive, ackRisk: form.risk, ackPrice: form.price, hp: form.hp }) })
+      .then(function (r) { return r.json(); }).then(function (d) {
+        if (d && d.ok) { S.step = 4; draw(); } else { b.disabled = false; b.textContent = 'Envoyer ma candidature'; fail((d && d.error) || 'Réessaie dans un instant.'); }
+      }).catch(function () { b.disabled = false; b.textContent = 'Envoyer ma candidature'; fail('Connexion impossible. Réessaie.'); });
+  };
+})();
+</script>
+</body></html>
