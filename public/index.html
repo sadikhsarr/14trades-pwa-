@@ -8150,6 +8150,7 @@ window.cmTopUpdate();
       '<div class="cx-car" onscroll="cm2Car(this)">' + cards + '</div>' + dots +
       '<div class="cx-fine">Je perçois une commission des courtiers partenaires. Le trading comporte un risque de perte. Contenu éducatif, pas un conseil financier.</div><button type="button" class="cx-x" onclick="cm2Sup(false)">Fermer</button></div></div>';
   }
+  var TX = [];
   var WL = { steps: false, bip: null };
   window.addEventListener('beforeinstallprompt', function (e) { WL.bip = e; });
   function wlStandalone() { return (window.matchMedia && matchMedia('(display-mode: standalone)').matches) || navigator.standalone === true; }
@@ -8243,6 +8244,7 @@ window.cmTopUpdate();
     else if (!D.ok) h += '<div class="c2-empty">Impossible de charger la page. Réessaie dans un instant.</div>';
     else {
       h += welcome();
+      TX.forEach(function (x) { h += '<div class="cx-msg"><small>MESSAGE DE SADIKH · ' + esc(day(x.at).toUpperCase()) + '</small>' + esc(x.txt) + '</div>'; });
       h += newsCard(D.news, D.partners);
       h += hero(D);
       if (D.msg) h += '<div class="cx-msg"><small>MESSAGE DE SADIKH</small>' + esc(D.msg) + '</div>';
@@ -8260,8 +8262,9 @@ window.cmTopUpdate();
     if (busy) return; busy = true;
     var c = (LS('14t_scalp_code') || LS('14t_access')).toUpperCase(), e = LS('14t_scalp_email') || LS('14t_email');
     var p2 = fetch(SRV + '/api/cposts?code=' + encodeURIComponent(c) + '&email=' + encodeURIComponent(e), { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (d) {
+      TX = (d && d.ok ? d.posts : []).filter(function (x) { return x.kind === 'text' && x.aud === 'all' && x.txt && Date.now() - new Date(x.at).getTime() < 7 * 864e5; }).slice(0, 3);
       O = (d && d.ok ? d.posts : []).filter(function (x) { return x.kind === 'order' && x.aud === 'all' && (x.status === 'pending' || x.status === 'active'); }).slice(0, 2).map(function (x) { return { asset: 'XAUUSD', dir: x.dir, entry: x.entry, stop: x.stop, tp1: x.tp1, tp2: x.tp2, tp1Hit: !!x.tp1Hit, tp2Hit: false, stopHit: false, state: x.status === 'pending' ? 'pending' : 'open' }; });
-    }).catch(function () { O = []; });
+    }).catch(function () { O = []; TX = []; });
     var p1 = fetch(SRV + '/api/comm/home', { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (d) { D = d; }).catch(function () { D = { ok: false }; });
     Promise.all([p1, p2]).then(function () { busy = false; draw(); });
   }
